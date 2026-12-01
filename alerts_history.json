@@ -5,6 +5,12 @@
   "RATP-SIV:InfoMessage::MSG.IVC.4941905880303078941:LOC": {
     "last_seen": "2026-12-01T04:29:45.097339+01:00",
     "hash": "4db973640a9822537c8916fc5de66dac29aa514b94a7dbed9c88c31ba2880073",
+    "active": false,
+    "kind": "stop"
+  },
+  "RATP-SIV:InfoMessage::MSG.IVC.4228848563378777994:LOC": {
+    "last_seen": "2026-12-01T04:30:46.597438+01:00",
+    "hash": "ef30960f125febbaddf39b77dbbe17e74270be87c70e918754cbc405b02e62c2",
     "active": true,
     "kind": "stop"
   }
